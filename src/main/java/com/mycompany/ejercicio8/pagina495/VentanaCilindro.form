@@ -38,11 +38,18 @@
                               <Component id="altura" min="-2" pref="37" max="-2" attributes="0"/>
                               <Component id="radio" min="-2" pref="37" max="-2" attributes="0"/>
                           </Group>
-                          <EmptySpace min="-2" pref="55" max="-2" attributes="0"/>
                           <Group type="103" groupAlignment="0" attributes="0">
-                              <Component id="calcular" min="-2" max="-2" attributes="0"/>
-                              <Component id="campoRadio" min="-2" pref="71" max="-2" attributes="0"/>
-                              <Component id="campoAltura" min="-2" pref="71" max="-2" attributes="0"/>
+                              <Group type="102" attributes="0">
+                                  <EmptySpace min="-2" pref="55" max="-2" attributes="0"/>
+                                  <Group type="103" groupAlignment="0" attributes="0">
+                                      <Component id="campoRadio" min="-2" pref="71" max="-2" attributes="0"/>
+                                      <Component id="campoAltura" min="-2" pref="71" max="-2" attributes="0"/>
+                                  </Group>
+                              </Group>
+                              <Group type="102" alignment="0" attributes="0">
+                                  <EmptySpace min="-2" pref="36" max="-2" attributes="0"/>
+                                  <Component id="calcular" min="-2" pref="92" max="-2" attributes="0"/>
+                              </Group>
                           </Group>
                       </Group>
                   </Group>
